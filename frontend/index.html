@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Password Strength Checker</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- 🌙 DARK MODE TOGGLE -->
+<div class="toggle" onclick="toggleMode()">🌙</div>
+
+<div class="container">
+
+    <h1>🔐 Password Checker</h1>
+
+    <!-- PASSWORD ANALYZER -->
+    <div class="card">
+        <input type="password" id="password" placeholder="Enter password">
+        <button onclick="togglePassword()">👁</button>
+
+        <div class="meter">
+            <div id="bar"></div>
+        </div>
+
+        <p id="strength"></p>
+        <p id="crack"></p>
+        <p id="warning" style="color:red;"></p>
+    </div>
+
+    <!-- GENERATOR -->
+    <div class="card">
+        <h3>Generate Password</h3>
+
+        <label>Length</label>
+        <input type="number" id="length" value="12" min="8" max="20">
+
+        <label>
+            <input type="checkbox" id="numbers" checked>
+            Numbers
+        </label>
+
+        <label>
+            <input type="checkbox" id="symbols" checked>
+            Symbols
+        </label>
+
+        <button onclick="generatePasswords()">Generate</button>
+
+        <ul id="suggestions"></ul>
+    </div>
+
+    <!-- SECURITY TIPS -->
+    <div class="card">
+        <h3>Security Tips</h3>
+        <ul>
+            <li>Use at least 12 characters</li>
+            <li>Mix uppercase, lowercase, numbers, symbols</li>
+            <li>Avoid personal info</li>
+            <li>Use password manager</li>
+        </ul>
+    </div>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
